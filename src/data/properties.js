@@ -405,8 +405,8 @@ export const PROPERTIES_DATA = [
   },
   {
     id: "prop-seven-sky",
-    title: "Seven Sky",
-    slug: "seven-sky-chhani-vadodara",
+    title: "Seven 9 Sky",
+    slug: "seven-9-sky-chhani-vadodara",
     type: "3 BHK Luxury Apartments",
     category: "buy",
     badge: "Premium Tower",
@@ -451,7 +451,7 @@ export const PROPERTIES_DATA = [
       "Fatehgunj Hub (4.5 km)",
       "Vadodara Railway Station (6.0 km)"
     ],
-    description: "Seven Sky — Elevate Your Lifestyle with 3 BHK Luxury Apartments in Chhani, Vadodara. Starting from ₹60 Lacs* with 2,190 sq.ft super built-up area, swimming pool, gymnasium, multipurpose hall, landscaped garden, and 24x7 security."
+    description: "Seven 9 Sky — Elevate Your Lifestyle with 3 BHK Luxury Apartments in Chhani, Vadodara. Starting from ₹60 Lacs* with 2,190 sq.ft super built-up area, swimming pool, gymnasium, multipurpose hall, landscaped garden, and 24x7 security."
   },
   {
     id: "prop-premium-commercial",
