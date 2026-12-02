@@ -20,8 +20,7 @@ export const PROPERTY_TYPES = [
   "4 BHK Luxury Villa",
   "5 BHK Luxury Villas",
   "4 BHK Tenements",
-  "Commercial Space",
-  "Standalone Commercial Building (G+4)"
+  "Commercial Space"
 ];
 
 export const BUDGET_RANGES = [
@@ -452,53 +451,5 @@ export const PROPERTIES_DATA = [
       "Vadodara Railway Station (6.0 km)"
     ],
     description: "Seven 9 Sky — Elevate Your Lifestyle with 3 BHK Luxury Apartments in Chhani, Vadodara. Starting from ₹60 Lacs* with 2,190 sq.ft super built-up area, swimming pool, gymnasium, multipurpose hall, landscaped garden, and 24x7 security."
-  },
-  {
-    id: "prop-premium-commercial",
-    title: "Premium Commercial Space",
-    slug: "amar-icon-premium-commercial-space-chhani-vadodara",
-    type: "Standalone Commercial Building (G+4)",
-    category: "commercial",
-    badge: "Valued at ₹109 Cr*",
-    price: 800000000,
-    priceDisplay: "₹ 80 Crore*",
-    location: "Chhani",
-    fullAddress: "Near Chhani Jakatnaka Junction, Main Road Touch Prime Frontage, Chhani, Vadodara - 391740",
-    bhk: 0,
-    bhkDisplay: "Standalone (G+4)",
-    bathrooms: 10,
-    balconies: 0,
-    superArea: "50,638 sq.ft",
-    carpetArea: "1,470 sq. yards plot area",
-    furnishing: "95% Completed Civil Structure (Ready for Fit-outs)",
-    facing: "1,470 sq. yards | Main Road Touch Prime Frontage",
-    floor: "Ground + 4 Expansive Open Floors",
-    possession: "Nearing Possession (95% Completed / Fit-out Stage)",
-    mainImage: "/premium-commercial-space.jpg",
-    gallery: [
-      "/premium-commercial-space.jpg"
-    ],
-    features: [
-      "High-visibility main-road frontage designed for maximum commercial footfall",
-      "Massive 50,638 sq.ft built-up area across Ground + 4 expansive open floors",
-      "Well-structured 1,470 sq.yard clear title commercial plot",
-      "95% civil and structural work executed by a reputed developer, ready for final custom fit-outs"
-    ],
-    amenities: [
-      "Dedicated Ground & Basement Parking Space",
-      "High-Speed Commercial Elevators",
-      "Wide Road Entrance & Dedicated Loading Bays",
-      "24x7 Security & CCTV Surveillance Infrastructure",
-      "Power Backup Provisions",
-      "Modern Firefighting System Infrastructure"
-    ],
-    nearby: [
-      "Chhani Jakatnaka Junction (100 m)",
-      "Chhani Lakefront (1.2 km)",
-      "Dumad Toll Plaza / NH-48 Highway (2.8 km)",
-      "Fatehgunj Commercial Hub (4.0 km)",
-      "Vadodara Railway Station (5.5 km)"
-    ],
-    description: "Amar Icon — A prime commercial landmark opportunity in Chhani, Vadodara. Featuring an entire Ground + 4 floor commercial structure with 50,638 sq.ft super built-up area on a 1,470 sq.yard plot. Valued at ₹109 Crores and offered at an attractive price of ₹80 Crores on an \"as-is\" condition basis with certified valuation documentation, ideal for corporate headquarters, institutional traders, healthcare facilities, or retail hubs."
   }
 ];
